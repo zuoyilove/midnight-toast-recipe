@@ -41,6 +41,7 @@ assert len(INGREDIENTS) <= 4, f"at most 4 pantry ingredients, got {len(INGREDIEN
 for ingredient in INGREDIENTS:
     assert ingredient in ENTRY, f"ingredient missing from entry: {ingredient}"
 assert "1 thick slice" in ENTRY, "entry must name its single slice of bread"
+assert ENTRY.count("slice") == 1, "entry must name exactly one slice of bread"
 
 
 def main() -> None:
